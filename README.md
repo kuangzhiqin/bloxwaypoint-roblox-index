@@ -1,91 +1,77 @@
-# BloxWaypoint — Public Roblox Game Wiki & Codes Index
+# BloxWaypoint — Public Roblox Game Wiki, Tools & Codes Index
 
 [![Website](https://img.shields.io/badge/Website-bloxwaypoint.com-2563eb)](https://bloxwaypoint.com/)
-[![Languages](https://img.shields.io/badge/Languages-EN%20%7C%20PT--BR-0f766e)](https://bloxwaypoint.com/pt-br/)
+[![Language](https://img.shields.io/badge/Edition-English-0f766e)](https://bloxwaypoint.com/games/)
 [![Feed](https://img.shields.io/badge/AI%20Index-llms.txt-475569)](https://bloxwaypoint.com/llms.txt)
 
-**BloxWaypoint** ([bloxwaypoint.com](https://bloxwaypoint.com/)) is an independent wiki and reference site for new and trending Roblox games. Each covered game includes links to its official Roblox experience and community channels, beginner routes, system references, and timestamped redemption code pages.
+**BloxWaypoint** ([bloxwaypoint.com](https://bloxwaypoint.com/)) is an independent wiki, interactive tools, and codes reference for new and trending Roblox games. Every featured cluster combines hands-on gameplay testing, official developer patch logs, interactive reference tools, and timestamped redemption code pages.
 
-> This repository is a **public documentation index and editorial methodology reference** for BloxWaypoint. It does not contain site source code. BloxWaypoint is an independent fan/editorial project and is not affiliated with Roblox Corporation.
-
----
-
-## How BloxWaypoint Verifies Codes & Game Data
-
-Roblox code pages frequently suffer from copied rumors, fake expiration dates, and fabricated "Updated today" timestamps. BloxWaypoint follows five strict verification rules:
-
-1. **Primary sources only** — Active codes and patch changes are verified directly against official developer Discord announcements/code channels, official Roblox experience descriptions, developer group pages, or direct in-game testing. Third-party aggregator blogs are never used as a code source.
-2. **Honest last-checked timestamps** — Every codes page records when the list was last verified against official sources, along with exact redemption steps, level/group prerequisites, and expired code archives.
-3. **No empty code spam** — If a newly launched game has no official code box or `0` active codes, BloxWaypoint states that plainly and automatically sets the `/codes/` page to `noindex` until official codes exist.
-4. **Real editorial dates** — Page `dateModified` and sitemap `<lastmod>` timestamps change only when the page content is substantively updated, never on automated builds.
-5. **Gameplay-backed guides** — New game wikis document real in-game mechanics, progression thresholds, drop/roll odds, and update schedules observed from live gameplay and official developer patch logs.
+> This repository is a **public documentation index only**. It contains a single `README.md` directory and zero site source code. BloxWaypoint is an independent fan/editorial project and is not affiliated with Roblox Corporation.
 
 ---
 
-## Site Directory & Machine-Readable Feeds
+## Editorial & Verification Standards
+
+1. **Official sources first**: Codes, patch logs, and mechanics are checked directly against official developer Discord servers, official Roblox game pages/APIs, and live in-game gameplay.
+2. **Real timestamps**: Every codes page displays when codes were checked, along with exact redemption paths, level/group prerequisites, and expired code archives.
+3. **Interactive tools & deep guides**: Flagship clusters include original gameplay screenshots, exact drop/roll tables, and interactive player tools such as the [Eleons 17-Type Interactive Calculator](https://bloxwaypoint.com/eleons/type-chart/).
+4. **Named editors**: Guides are written and maintained by our named editorial team listed at [bloxwaypoint.com/authors](https://bloxwaypoint.com/authors/).
+
+---
+
+## Site Directory & Feeds
 
 - **Homepage**: https://bloxwaypoint.com/
 - **All Roblox Game Wikis (A–Z)**: https://bloxwaypoint.com/games/
 - **Browse by Genre**: https://bloxwaypoint.com/categories/
 - **Upcoming Roblox Release Calendar**: https://bloxwaypoint.com/upcoming/
-- **Brazilian Portuguese Editions (PT-BR)**: https://bloxwaypoint.com/pt-br/
-- **About & Editorial Standards**: https://bloxwaypoint.com/about/
+- **Editorial Team & Authors**: https://bloxwaypoint.com/authors/
+- **About BloxWaypoint**: https://bloxwaypoint.com/about/
 - **XML Sitemap**: https://bloxwaypoint.com/sitemap.xml
-- **LLM / AI Discovery File**: https://bloxwaypoint.com/llms.txt
+- **LLM Discovery File**: https://bloxwaypoint.com/llms.txt
 
 ---
 
-## Recently Added & Rising Roblox Wikis (December 2026)
+## Flagship Multi-Page Clusters & Interactive Tools (December 2026)
 
-| Game | Wiki Hub | Codes / Status |
-| :--- | :--- | :--- |
-| **Reverse Tower Defense** | [Wiki & Beginner Guide](https://bloxwaypoint.com/reverse-tower-defense/) | No official code box yet |
-| **Snipe For Cars** | [Wiki, Guns & Zones](https://bloxwaypoint.com/snipe-for-cars/) | No official codes yet |
-| **Grow Wings** | [Wiki, Ascension & Pets](https://bloxwaypoint.com/grow-wings/) | [Active Codes](https://bloxwaypoint.com/grow-wings/codes/) |
-| **Shinobi Origins** | [Wiki, Bloodlines & Bosses](https://bloxwaypoint.com/shinobi-origins/) | [Active Codes](https://bloxwaypoint.com/shinobi-origins/codes/) |
-| **Gold Empire** | [Wiki, Excavators & Prices](https://bloxwaypoint.com/gold-empire/) | No official codes yet |
-| **VESSEL** | [Wiki, Free RIG & Badges](https://bloxwaypoint.com/vessel/) | [Active Codes](https://bloxwaypoint.com/vessel/codes/) |
-| **Bike Engine** | [Wiki, Bikes & Cash](https://bloxwaypoint.com/bike-engine/) | [Active Codes](https://bloxwaypoint.com/bike-engine/codes/) |
-
----
-
-## Featured Multi-Page & Flagship Roblox Wikis
-
-| Game | Wiki Hub | Codes | Key Sub-Guides |
+| Game | Wiki Hub | Codes | Deep Guides & Interactive Tools |
 | :--- | :--- | :--- | :--- |
-| **Road to Area 51** | [Wiki Hub](https://bloxwaypoint.com/road-to-area-51/) | [Active Codes](https://bloxwaypoint.com/road-to-area-51/codes/) | [Class Tier List](https://bloxwaypoint.com/road-to-area-51/tier-list/) · [Safe Code Guide](https://bloxwaypoint.com/road-to-area-51/safe-code/) |
-| **Anime Pixel Legends** | [Wiki Hub](https://bloxwaypoint.com/anime-pixel-legends/) | [Active Codes](https://bloxwaypoint.com/anime-pixel-legends/codes/) | [Hero Tier List](https://bloxwaypoint.com/anime-pixel-legends/tier-list/) |
-| **Grimwilds** | [Wiki Hub](https://bloxwaypoint.com/grimwilds/) | [Active Codes](https://bloxwaypoint.com/grimwilds/codes/) | [Classes & Subclasses](https://bloxwaypoint.com/grimwilds/classes/) |
-| **Stand Out** | [Wiki Hub](https://bloxwaypoint.com/stand-out/) | [Active Codes](https://bloxwaypoint.com/stand-out/codes/) | [Stand Tier List](https://bloxwaypoint.com/stand-out/tier-list/) |
-| **Anime Champions X** | [Wiki Hub](https://bloxwaypoint.com/anime-champions-x/) | [Active Codes](https://bloxwaypoint.com/anime-champions-x/codes/) | Quests, Champions & Updates |
-| **Kizuna High** | [Wiki Hub](https://bloxwaypoint.com/kizuna-high/) | [Active Codes](https://bloxwaypoint.com/kizuna-high/codes/) | Combat, Classes & Rerolls |
-| **Pixel Lineage** | [Wiki Hub](https://bloxwaypoint.com/pixel-lineage/) | [Active Codes](https://bloxwaypoint.com/pixel-lineage/codes/) | Starting Classes & Progression |
-| **Wake Up An Animal** | [Wiki Hub](https://bloxwaypoint.com/wake-up-an-animal/) | [Active Codes](https://bloxwaypoint.com/wake-up-an-animal/codes/) | Echo Rift & Instruments |
-| **Throw An Egg Into Space** | [Wiki Hub](https://bloxwaypoint.com/throw-an-egg-into-space/) | [Active Codes](https://bloxwaypoint.com/throw-an-egg-into-space/codes/) | Eggs, Strength & Item Index |
-| **Snipe For Animals** | [Wiki Hub](https://bloxwaypoint.com/snipe-for-animals/) | [Active Codes](https://bloxwaypoint.com/snipe-for-animals/codes/) | Range & Animal Index |
-| **Build an AI** | [Wiki Hub](https://bloxwaypoint.com/build-an-ai/) | [Active Codes](https://bloxwaypoint.com/build-an-ai/codes/) | Hardware, Cooling & Models |
-| **Voxel Magic Battles** | [Wiki Hub](https://bloxwaypoint.com/voxel-magic-battles/) | [Active Codes](https://bloxwaypoint.com/voxel-magic-battles/codes/) | Magic Skill Tree & Bosses |
-| **Night With Opah** | [Wiki Hub](https://bloxwaypoint.com/night-with-opah/) | [Active Codes](https://bloxwaypoint.com/night-with-opah/codes/) | Keys, Endings & Badges |
-| **Basketball Duels** | [Wiki Hub](https://bloxwaypoint.com/basketball-duels/) | [Active Codes](https://bloxwaypoint.com/basketball-duels/codes/) | Shot Timing, Styles & Controls |
-| **Rod and Reef** | [Wiki Hub](https://bloxwaypoint.com/rod-and-reef/) | [Active Codes](https://bloxwaypoint.com/rod-and-reef/codes/) | Rods, Bait & Fishing Quests |
-| **Blox Fruits** | [Wiki Hub](https://bloxwaypoint.com/blox-fruits/) | [Active Codes](https://bloxwaypoint.com/blox-fruits/codes/) | Seas, Fruits & Mastery Basics |
-
-For the complete list of covered experiences, see the [All Games Directory](https://bloxwaypoint.com/games/).
+| **Eleons (Public Beta)** | [Eleons Roblox Wiki](https://bloxwaypoint.com/eleons/) | [Eleons Codes](https://bloxwaypoint.com/eleons/codes/) | [Eleons Type Chart & 17-Type Calculator](https://bloxwaypoint.com/eleons/type-chart/) · [Starters Guide](https://bloxwaypoint.com/eleons/starters/) · [Tier List](https://bloxwaypoint.com/eleons/tier-list/) · [Beginner Walkthrough](https://bloxwaypoint.com/eleons/guide/) |
+| **Grimwilds** | [Grimwilds Wiki](https://bloxwaypoint.com/grimwilds/) | [Active Codes](https://bloxwaypoint.com/grimwilds/codes/) | [Grimsmas Event Guide](https://bloxwaypoint.com/grimwilds/grimsmas-event/) · [All 17 Races](https://bloxwaypoint.com/grimwilds/races/) · [Bosses Guide](https://bloxwaypoint.com/grimwilds/bosses/) · [Tier List](https://bloxwaypoint.com/grimwilds/tier-list/) · [Subclasses](https://bloxwaypoint.com/grimwilds/subclasses/) |
+| **Shinobi Origins** | [Shinobi Origins Wiki](https://bloxwaypoint.com/shinobi-origins/) | [Active Codes](https://bloxwaypoint.com/shinobi-origins/codes/) | [Stats & Level 200 Builds](https://bloxwaypoint.com/shinobi-origins/stats/) · [Suzanu Unlock Guide](https://bloxwaypoint.com/shinobi-origins/suzanu-guide/) · [Bloodlines Tier List](https://bloxwaypoint.com/shinobi-origins/bloodlines-tier-list/) · [Bosses & Drops](https://bloxwaypoint.com/shinobi-origins/bosses-drops/) |
+| **Ascendia Online** | [Ascendia Online Wiki](https://bloxwaypoint.com/ascendia-online/) | [Active Codes](https://bloxwaypoint.com/ascendia-online/codes/) | [Blessings, Races & Lineages Tier List](https://bloxwaypoint.com/ascendia-online/tier-list/) · [Floor 3, Bosses & Forge Guide](https://bloxwaypoint.com/ascendia-online/guide/) |
+| **Road to Area 51** | [Road to Area 51 Wiki](https://bloxwaypoint.com/road-to-area-51/) | [Active Codes](https://bloxwaypoint.com/road-to-area-51/codes/) | [Weapons & Best Trucks](https://bloxwaypoint.com/road-to-area-51/weapons-trucks/) · [All Endings](https://bloxwaypoint.com/road-to-area-51/endings/) · [Safe Code & Model 90](https://bloxwaypoint.com/road-to-area-51/safe-code/) · [Class Tier List](https://bloxwaypoint.com/road-to-area-51/tier-list/) |
+| **Reverse Tower Defense** | [Reverse Tower Defense Wiki](https://bloxwaypoint.com/reverse-tower-defense/) | No official code box yet | [Undead Fields & Evolutions](https://bloxwaypoint.com/reverse-tower-defense/undead-fields/) · [Unit Tier List](https://bloxwaypoint.com/reverse-tower-defense/tier-list/) · [Music Notes Guide](https://bloxwaypoint.com/reverse-tower-defense/music-notes/) |
+| **CALAMITY** | [CALAMITY Wiki](https://bloxwaypoint.com/calamity/) | No official codes yet | [Cursed Technique Tier List](https://bloxwaypoint.com/calamity/tier-list/) · [Clans & Techniques](https://bloxwaypoint.com/calamity/clans-cursed-techniques/) · [Progression & Vows](https://bloxwaypoint.com/calamity/progression-vows/) |
+| **Anime Pixel Legends** | [Anime Pixel Legends Wiki](https://bloxwaypoint.com/anime-pixel-legends/) | [Active Codes](https://bloxwaypoint.com/anime-pixel-legends/codes/) | [Pet Tier List, Traits & Bonds](https://bloxwaypoint.com/anime-pixel-legends/pet-tier-list/) · [Hero Tier List](https://bloxwaypoint.com/anime-pixel-legends/tier-list/) · [Best Teams](https://bloxwaypoint.com/anime-pixel-legends/best-teams/) |
 
 ---
 
-## Português (PT-BR)
+## More Active Roblox Wikis & Codes
 
-Selected wikis are also published in Brazilian Portuguese:
+| Game | Wiki Hub | Codes | Key Guides |
+| :--- | :--- | :--- | :--- |
+| **Siren: INVASION** | [Wiki Hub](https://bloxwaypoint.com/siren-invasion/) | [Active Codes](https://bloxwaypoint.com/siren-invasion/codes/) | [Roles, Vehicles & Strategy Guide](https://bloxwaypoint.com/siren-invasion/guide/) |
+| **The Last Train** | [Wiki Hub](https://bloxwaypoint.com/the-last-train/) | No official codes yet | [Anomalies & Ending Guide](https://bloxwaypoint.com/the-last-train/anomalies-ending/) |
+| **Five Nights TD Legacy** | [Wiki Hub](https://bloxwaypoint.com/five-nights-td-legacy/) | [Active Codes](https://bloxwaypoint.com/five-nights-td-legacy/codes/) | [Units & Enchants Guide](https://bloxwaypoint.com/five-nights-td-legacy/units-guide/) |
+| **Grow Wings** | [Wiki Hub](https://bloxwaypoint.com/grow-wings/) | [Active Codes](https://bloxwaypoint.com/grow-wings/codes/) | [Ascension Guide](https://bloxwaypoint.com/grow-wings/ascension-guide/) · [Zones & Index](https://bloxwaypoint.com/grow-wings/zones-index-guide/) |
+| **Snipe For Animals** | [Wiki Hub](https://bloxwaypoint.com/snipe-for-animals/) | [Active Codes](https://bloxwaypoint.com/snipe-for-animals/codes/) | [Subzero Rift Guide](https://bloxwaypoint.com/snipe-for-animals/subzero-rift-guide/) · [Animals Index](https://bloxwaypoint.com/snipe-for-animals/animals/) |
+| **Throw An Egg Into Space** | [Wiki Hub](https://bloxwaypoint.com/throw-an-egg-into-space/) | [Active Codes](https://bloxwaypoint.com/throw-an-egg-into-space/codes/) | [Infinity Update Guide](https://bloxwaypoint.com/throw-an-egg-into-space/infinity-update-guide/) |
+| **Stand Out** | [Wiki Hub](https://bloxwaypoint.com/stand-out/) | [Active Codes](https://bloxwaypoint.com/stand-out/codes/) | [Stand Tier List](https://bloxwaypoint.com/stand-out/tier-list/) · [Stands & Movesets](https://bloxwaypoint.com/stand-out/stands/) |
+| **Anime Champions X** | [Wiki Hub](https://bloxwaypoint.com/anime-champions-x/) | [Active Codes](https://bloxwaypoint.com/anime-champions-x/codes/) | [Champion Tier List](https://bloxwaypoint.com/anime-champions-x/tier-list/) · [Champions List](https://bloxwaypoint.com/anime-champions-x/champions/) |
+| **Basketball Duels** | [Wiki Hub](https://bloxwaypoint.com/basketball-duels/) | [Active Codes](https://bloxwaypoint.com/basketball-duels/codes/) | [Controls & Styles Guide](https://bloxwaypoint.com/basketball-duels/guide/) |
+| **Build an AI** | [Wiki Hub](https://bloxwaypoint.com/build-an-ai/) | [Active Codes](https://bloxwaypoint.com/build-an-ai/codes/) | [Hardware & Models Guide](https://bloxwaypoint.com/build-an-ai/guide/) |
+| **Ragdoll Soccer** | [Wiki Hub](https://bloxwaypoint.com/ragdoll-soccer/) | [Active Codes](https://bloxwaypoint.com/ragdoll-soccer/codes/) | Controls & Match Modes |
+| **Bike Engine** | [Wiki Hub](https://bloxwaypoint.com/bike-engine/) | [Active Codes](https://bloxwaypoint.com/bike-engine/codes/) | Bikes & Progression |
+| **Ragdoll Restaurant** | [Wiki Hub](https://bloxwaypoint.com/ragdoll-restaurant/) | [Active Codes](https://bloxwaypoint.com/ragdoll-restaurant/codes/) | Secret Quests & Vehicles |
+| **Animon** | [Wiki Hub](https://bloxwaypoint.com/animon/) | [Active Codes](https://bloxwaypoint.com/animon/codes/) | [Animon List](https://bloxwaypoint.com/animon/animon-list/) |
+| **Kizuna High** | [Wiki Hub](https://bloxwaypoint.com/kizuna-high/) | [Active Codes](https://bloxwaypoint.com/kizuna-high/codes/) | Combat, Classes & Rerolls |
+| **Dont Splash** | [Wiki Hub](https://bloxwaypoint.com/dont-splash/) | [Active Codes](https://bloxwaypoint.com/dont-splash/codes/) | [Poolrooms Guide](https://bloxwaypoint.com/dont-splash/poolrooms/) |
 
-- [BloxWaypoint PT-BR](https://bloxwaypoint.com/pt-br/)
-- [Stand Out Wiki (PT-BR)](https://bloxwaypoint.com/pt-br/stand-out/) · [Tier List (PT-BR)](https://bloxwaypoint.com/pt-br/stand-out/tier-list/)
-- [Pixel Lineage Wiki (PT-BR)](https://bloxwaypoint.com/pt-br/pixel-lineage/) · [Códigos (PT-BR)](https://bloxwaypoint.com/pt-br/pixel-lineage/codes/)
-- [Rod and Reef Wiki (PT-BR)](https://bloxwaypoint.com/pt-br/rod-and-reef/) · [Códigos (PT-BR)](https://bloxwaypoint.com/pt-br/rod-and-reef/codes/)
-- [Multiversal Piece Wiki (PT-BR)](https://bloxwaypoint.com/pt-br/multiversal-piece/)
+For all covered games, browse the [All Games Directory](https://bloxwaypoint.com/games/).
 
 ---
 
 ## Corrections & Contact
 
-Spotted an expired code, a changed level requirement, or a new official patch? Reach the editors via [bloxwaypoint.com/contact](https://bloxwaypoint.com/contact/) or email `contact@bloxwaypoint.com` with the page URL and an official source.
+Spotted an expired code, a changed stat, or a new developer patch? Reach our editorial team via [bloxwaypoint.com/contact](https://bloxwaypoint.com/contact/) or email `contact@bloxwaypoint.com` with the page URL and an official source.
